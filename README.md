@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Megido is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://megido.io/
+Megido provides an MCP server and HTTP API for market research, offering a curated corpus of websites with observed revenue. It enables AI agents and developers to query niches, projects, and revenue data across 400K+ sites in over 120 countries, with free quota and paid credit packages.
+
+**Areas:** MarketResearch · AI · Data · Revenue · API
+
+## Megido on APIs.io
+
+Everything profiled for Megido is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/megido-io/](https://apis.io/providers/megido-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (5)
+
+- [Megido Domains and profiles API](https://apis.io/apis/megido-io/megido-io-domains-and-profiles-api/) — Paid tools that reveal domains and sell profile parts
+- [Megido Keys API](https://apis.io/apis/megido-io/megido-io-keys-api/) — A key of your user's account through a link they open and allow, without a key
+- [Megido Niches and projects API](https://apis.io/apis/megido-io/megido-io-niches-and-projects-api/) — Paid tools that find and open niches and projects, anonymous until revealed
+- [Megido Service API](https://apis.io/apis/megido-io/megido-io-service-api/) — Free tools: what the server offers, your organization's usage, the client guide and feedback
+- [Megido Tasks API](https://apis.io/apis/megido-io/megido-io-tasks-api/) — Tasks for Megido's agents, for an organization with agents enabled
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Megido Agentic Access](https://apis.io/agentic-access/megido-io/megido-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Country](https://apis.io/schemas/megido-io/megido-io-country/)
+- [GetAudienceAnswer](https://apis.io/schemas/megido-io/megido-io-get-audience-answer/)
+- [GetChannelsAnswer](https://apis.io/schemas/megido-io/megido-io-get-channels-answer/)
+- [GetKeywordsAnswer](https://apis.io/schemas/megido-io/megido-io-get-keywords-answer/)
+- [KeyIssued](https://apis.io/schemas/megido-io/megido-io-key-issued/)
+- [KeyRequest](https://apis.io/schemas/megido-io/megido-io-key-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Megido Io Context](https://apis.io/jsonld/megido-io/megido-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Megido API Rules](https://apis.io/rules/megido-io/megido-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Megido Authentication](https://apis.io/security/megido-io/megido-io-authentication/)
+- [Megido Domain Security](https://apis.io/security/megido-io/megido-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Megido Plans Pricing](https://apis.io/plans/megido-io/megido-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://megido.io/)
+- [Documentation](https://megido.io/docs/api)
+- [Getting started](https://megido.io/docs/api/quickstart)
+- [Pricing](https://megido.io/pricing)
+- [Changelog](https://megido.io/docs/api/changelog)
+- [Terms of service](https://megido.io/terms)
+- [Privacy policy](https://megido.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 55.6** — strong · rubric 0.30.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 71.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 70.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/megido-io/](https://apis.io/providers/megido-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Megido: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/megido-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
